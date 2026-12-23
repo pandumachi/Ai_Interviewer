@@ -1,4 +1,4 @@
-"""Beyond Presence avatar creation and transcript calls."""
+"""Beyond Presence avatar creation and transcript calls. """
 
 import time
 
