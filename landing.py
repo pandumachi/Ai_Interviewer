@@ -1,4 +1,4 @@
-"""Premium landing page for the existing Streamlit interview application."""
+"""Premium landing page for the existing Streamlit interview application. """
 
 import streamlit as st
 import streamlit.components.v1 as components
