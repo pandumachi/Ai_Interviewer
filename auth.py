@@ -1,4 +1,4 @@
-"""Account storage and Streamlit authentication screens."""
+"""Account storage and Streamlit authentication screens. """
 
 import hashlib
 import hmac
